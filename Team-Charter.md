@@ -17,3 +17,24 @@ Work together, support one another, and learn from one another to finish our pro
 # Tools
 
 Waffle.io
+
+# Our Stack
+
+* React
+* CSS3
+
+# Coding Standards
+
+## CSS
+* Id selectors are only used for JS. Never use an id selector for CSS styles.
+* Class selectors are used for CSS styles.
+
+## JavaScript
+* Don't Repeat Yourself (DRY) code as often as possible
+* Variable, Function, Class, etc... names should be as semantic as possible.
+  * DON'T DO: `for (let i=...) {}; or let s=...`
+  * DO: `for (let styleIndex=...){}; or let styleFinder=...`
+
+
+
+  
